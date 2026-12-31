@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Last Letter Chain</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;background:#0f0c29;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;min-height:100vh;overflow-x:hidden}
+.deco{position:fixed;font-size:42px;opacity:.13;pointer-events:none;animation:float 9s ease-in-out infinite;z-index:0}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-30px) rotate(15deg)}}
+.screen{display:none;position:relative;z-index:1;min-height:100vh;padding:18px}
+.screen.active{display:block}
+h1{font-size:64px;text-align:center;font-weight:900;background:linear-gradient(90deg,#ff6ec4,#ffd86f,#6effb4,#6ec8ff);-webkit-background-clip:text;background-clip:text;color:transparent;margin:16px 0 4px;letter-spacing:2px}
+.sub{text-align:center;opacity:.8;font-size:20px;margin-bottom:22px}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:20px;backdrop-filter:blur(8px);max-width:900px;margin:0 auto 16px}
+.card h3{margin-bottom:12px;font-size:20px;color:#ffd86f}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.pill{border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;padding:10px 18px;border-radius:999px;font-size:17px;cursor:pointer;font-weight:600;transition:.2s}
+.pill:hover{transform:translateY(-2px)}
+.pill.on{background:linear-gradient(90deg,#ff6ec4,#7873f5);border-color:transparent;box-shadow:0 6px 20px rgba(255,110,196,.4)}
+input[type=text],input[type=number]{background:rgba(0,0,0,.3);border:2px solid rgba(255,255,255,.25);color:#fff;border-radius:12px;padding:10px 14px;font-size:17px;outline:none}
+input:focus{border-color:#6effb4}
+.btn{border:none;border-radius:16px;padding:14px 28px;font-size:20px;font-weight:800;cursor:pointer;color:#fff;background:linear-gradient(90deg,#11998e,#38ef7d);box-shadow:0 6px 0 rgba(0,0,0,.3);transition:.15s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.3)}
+.btn.red{background:linear-gradient(90deg,#eb3349,#f45c43)}
+.btn.blue{background:linear-gradient(90deg,#2193b0,#6dd5ed)}
+.btn.purple{background:linear-gradient(90deg,#8e2de2,#4a00e0)}
+.btn.small{padding:8px 16px;font-size:16px}
+.big-start{display:block;margin:20px auto;font-size:30px;padding:18px 60px}
+/* game */
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.badge{background:rgba(255,255,255,.12);padding:8px 16px;border-radius:999px;font-weight:700;font-size:18px}
+.scores{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.team{min-width:170px;border-radius:18px;padding:10px 14px;text-align:center;border:3px solid transparent;transition:.3s;background:rgba(255,255,255,.08)}
+.team.turn{transform:scale(1.08);border-color:#fff;box-shadow:0 0 30px rgba(255,255,255,.4)}
+.team.dead{opacity:.35;filter:grayscale(1)}
+.team .nm{font-weight:800;font-size:20px}
+.team .sc{font-size:34px;font-weight:900}
+.team .hearts{font-size:20px;letter-spacing:2px;min-height:26px}
+.sbtn{width:36px;height:36px;border-radius:50%;border:none;font-size:22px;font-weight:900;cursor:pointer;background:rgba(255,255,255,.25);color:#fff}
+.stage{display:grid;grid-template-columns:320px 1fr;gap:20px;max-width:1250px;margin:0 auto;align-items:center}
+.ringwrap{position:relative;width:300px;height:300px;margin:auto}
+.ringwrap svg{transform:rotate(-90deg)}
+.ring-bg{stroke:rgba(255,255,255,.1)}
+.ring{stroke:#38ef7d;stroke-linecap:round;transition:stroke .3s}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.letter{font-size:130px;font-weight:900;line-height:1;text-shadow:0 0 30px rgba(255,216,111,.8);color:#ffd86f}
+.secs{font-size:28px;font-weight:800;opacity:.9}
+.ringwrap.urgent{animation:shake .25s infinite}
+@keyframes shake{0%,100%{transform:translate(0)}25%{transform:translate(-4px,2px)}75%{transform:translate(4px,-2px)}}
+.pop{animation:pop .4s}
+@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+.inputrow{display:flex;gap:10px;justify-content:center;margin:14px 0}
+#word{font-size:30px;width:100%;max-width:460px;text-align:center;text-transform:lowercase;font-weight:700}
+.msg{text-align:center;font-size:24px;font-weight:800;min-height:36px}
+.chain{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:12px;max-height:300px;overflow:auto}
+.bub{padding:10px 18px;border-radius:999px;font-size:24px;font-weight:800;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.3);animation:pop .45s}
+.bub b{color:#ffd86f;text-decoration:underline;font-size:28px}
+.bub .first{color:#fff;opacity:.85}
+.arrow{opacity:.5;font-size:22px}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.stars{font-size:28px;text-align:center}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;z-index:50;flex-direction:column;text-align:center}
+.overlay.show{display:flex}
+.overlay .huge{font-size:110px;font-weight:900;animation:pop .5s}
+.overlay .why{font-size:30px;margin:10px 0 24px}
+.confetti{position:fixed;top:-20px;width:12px;height:18px;z-index:60;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.keys{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;max-width:640px;margin:10px auto}
+.key{font-size:30px;font-weight:900;padding:12px 0;border-radius:14px;border:none;color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.35);transition:.1s}
+.key:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.35)}
+.hint{text-align:center;opacity:.85;font-size:18px}
+.judge{display:none;gap:10px;justify-content:center;margin-top:6px}
+.judge.show{display:flex}
+@media(max-width:900px){.stage{grid-template-columns:1fr}h1{font-size:42px}}
+</style>
+</head>
+<body>
+
+<!-- MENU -->
+<div class="screen active" id="menu">
+  <h1>🔗 LAST LETTER CHAIN 🔗</h1>
+  <div class="sub">Say a word that starts with the <b>last letter</b> of the previous word!</div>
+
+  <div class="card">
+    <h3>🎮 Game mode</h3>
+    <div class="row">
+      <button class="pill on" data-mode="teams">👥 Teams</button>
+      <button class="pill" data-mode="class">🏫 Whole class</button>
+    </div>
+    <div id="teamsBox">
+      <div class="row">Number of teams:
+        <button class="pill" data-tc="2">2</button><button class="pill on" data-tc="3">3</button><button class="pill" data-tc="4">4</button>
+      </div>
+      <div class="row" id="teamNames"></div>
+      <div class="row">Lives per team: <input type="number" id="lives" value="3" min="1" max="5" style="width:80px"></div>
+    </div>
+    <div id="classBox" style="display:none">
+      <div class="row">Class name: <input type="text" id="className" value="PRI6-0037"></div>
+      <div class="row" style="opacity:.8">Students take turns. Wrong / too slow = that student is OUT and sits down. Every correct word = ⭐ for the class!</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📜 Round rule</h3>
+    <div class="row">
+      <button class="pill on" data-rule="free">🆓 Free</button>
+      <button class="pill" data-rule="animals">🐘 Animals only</button>
+      <button class="pill" data-rule="food">🍕 Food only</button>
+      <button class="pill" data-rule="long">📏 5+ letters</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>⚙️ Settings</h3>
+    <div class="row">⏱️ Seconds per turn:
+      <button class="pill" data-t="3">3</button><button class="pill on" data-t="5">5</button><button class="pill" data-t="7">7</button><button class="pill" data-t="10">10</button>
+      <input type="number" id="customT" placeholder="other" min="2" max="60" style="width:100px">
+    </div>
+    <div class="row">✍️ Input: <button class="pill on" data-inp="tap">👆 Tap last letter (fast, no typing)</button><button class="pill" data-inp="type">⌨️ Type the words</button></div>
+    <div class="row">🔊 Sound: <button class="pill on" id="sndMenu">ON</button></div>
+  </div>
+  <button class="btn big-start" id="startBtn">▶ START</button>
+</div>
+
+<!-- GAME -->
+<div class="screen" id="game">
+  <div class="top">
+    <button class="btn small purple" id="menuBtn">☰ Menu</button>
+    <div class="badge" id="ruleBadge">Free</div>
+    <div class="badge" id="lenBadge">Chain: 0</div>
+    <button class="btn small blue" id="sndBtn">🔊</button>
+  </div>
+  <div class="scores" id="scores"></div>
+
+  <div class="stage">
+    <div>
+      <div class="ringwrap" id="ringwrap">
+        <svg width="300" height="300"><circle class="ring-bg" cx="150" cy="150" r="130" stroke-width="22" fill="none"/>
+        <circle class="ring" id="ring" cx="150" cy="150" r="130" stroke-width="22" fill="none"/></svg>
+        <div class="center"><div class="letter" id="letter">?</div><div class="secs" id="secs">ANY letter</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="msg" id="msg">Type the first word to begin!</div>
+      <div id="tapBox">
+        <div class="hint">Student says a word ✅ → tap its <b>LAST letter</b> (or press the key on the keyboard)</div>
+        <div class="keys" id="keys"></div>
+      </div>
+      <div class="inputrow" id="typeBox">
+        <input type="text" id="word" placeholder="type the word + Enter" autocomplete="off">
+        <button class="btn" id="okBtn">✔</button>
+      </div>
+      <div class="judge" id="judge">
+        <span style="font-size:20px;align-self:center">Is it OK? 👩‍🏫</span>
+        <button class="btn small" id="accBtn">✅ Yes</button>
+        <button class="btn small red" id="rejBtn">❌ No</button>
+      </div>
+      <div class="controls">
+        <button class="btn small blue" id="pauseBtn">⏸ Pause</button>
+        <button class="btn small red" id="outBtn">💥 Out!</button>
+        <button class="btn small purple" id="skipBtn">⏭ Skip letter</button>
+        <button class="btn small" id="newBtn">🔄 New chain</button>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="max-width:1250px;margin-top:16px">
+    <div class="chain" id="chain"><span style="opacity:.5">The word chain appears here…</span></div>
+  </div>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="huge" id="ovBig">OUT!</div>
+  <div class="why" id="ovWhy"></div>
+  <button class="btn" id="ovBtn">Continue ▶</button>
+</div>
+
+<script>
+// ---------- word lists for Animals / Food ----------
+const ANIMALS="alligator ant anteater antelope ape armadillo baboon badger bat bear beaver bee beetle bird bison boar buffalo bull butterfly camel canary cat caterpillar cheetah chicken chimpanzee chipmunk clam cobra cockroach cow coyote crab crane cricket crocodile crow deer dingo dinosaur dog dolphin donkey dove dragonfly duck eagle eel elephant elk emu falcon ferret finch fish flamingo fly fox frog gazelle gecko gerbil gibbon giraffe goat goldfish goose gorilla grasshopper guinea hamster hare hawk hedgehog hen heron hippo hippopotamus horse hummingbird hyena ibis iguana impala insect jackal jaguar jellyfish kangaroo kingfisher kitten koala ladybird ladybug lamb leopard lion lizard llama lobster lynx macaw magpie mammoth manatee meerkat mole mongoose monkey moose mosquito moth mouse mule newt nightingale octopus orangutan orca ostrich otter owl ox oyster panda panther parrot peacock pelican penguin pig pigeon piglet pony porcupine possum puma puppy python quail rabbit raccoon rat raven reindeer rhino rhinoceros robin rooster salmon scorpion seahorse seal shark sheep shrimp skunk sloth slug snail snake sparrow spider squid squirrel starfish stingray stork swan tadpole tiger toad tortoise toucan turkey turtle unicorn viper vulture walrus wasp weasel whale wolf woodpecker worm yak zebra".split(" ");
+const FOOD="almond apple apricot avocado bacon bagel banana bean beef biscuit blueberry bread broccoli burger butter cabbage cake candy carrot cauliflower cereal cheese cherry chicken chili chips chocolate coconut cookie corn crab cracker cream croissant cucumber cupcake curry date donut doughnut dumpling egg eggplant fig fish flour fries garlic grape grapefruit guava ham hamburger honey hotdog ice icecream jam jelly juice kebab ketchup kiwi lemon lemonade lettuce lime lobster lollipop mango meat melon milk muffin mushroom noodle noodles nut nuts oat oats olive omelette onion orange pancake papaya pasta pea peach peanut pear pepper pho pie pineapple pizza plum popcorn pork potato prawn pudding pumpkin radish raisin rice salad salami salmon salt sandwich sausage shrimp soup spaghetti spinach steak strawberry sugar sushi sweetcorn taco tea toast tofu tomato tuna turkey vanilla vegetable waffle walnut water watermelon yam yogurt yoghurt zucchini".split(" ");
+const RULES={free:"🆓 Free",animals:"🐘 Animals only",food:"🍕 Food only",long:"📏 5+ letters"};
+const COLORS=["#ff6ec4","#7873f5","#38ef7d","#f7971e","#00c6ff","#f45c43","#a18cd1","#11998e","#fc466b","#3f5efb"];
+const TEAMCOL=["#ff6ec4","#00c6ff","#38ef7d","#f7971e"];
+
+// ---------- state ----------
+let S={inp:"tap",mode:"teams",tc:3,rule:"free",t:5,sound:true,names:["Tigers","Dragons","Rockets","Stars"],lives:3,className:"PRI6-0037"};
+let G={};
+let timer=null,left=0,paused=false,running=false,pendingWord=null;
+const $=id=>document.getElementById(id);
+
+// ---------- sounds ----------
+let AC=null;
+function ac(){if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();return AC}
+function tone(f,d,type="sine",v=.2,delay=0){if(!S.sound)return;try{const a=ac(),o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,a.currentTime+delay);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+delay+d);o.connect(g);g.connect(a.destination);o.start(a.currentTime+delay);o.stop(a.currentTime+delay+d)}catch(e){}}
+const snd={
+ tick:(urgent)=>tone(urgent?1200:800,.08,"square",.12),
+ ok:()=>{[523,659,784,1047].forEach((f,i)=>tone(f,.18,"triangle",.25,i*.08))},
+ buzz:()=>{tone(150,.6,"sawtooth",.3);tone(110,.6,"square",.2,.05)},
+ win:()=>{[523,523,659,784,659,784,1047].forEach((f,i)=>tone(f,.25,"triangle",.28,i*.15))},
+ click:()=>tone(600,.05,"sine",.1)
+};
+
+// ---------- decorations (random positions) ----------
+const DEC=["🔤","🔗","⭐","🐘","🍕","⏱️","💬","🚀","🎯","✨","🦊","🍉"];
+for(let i=0;i<14;i++){const d=document.createElement("div");d.className="deco";d.textContent=DEC[i%DEC.length];d.style.left=Math.random()*95+"vw";d.style.top=Math.random()*92+"vh";d.style.animationDelay=(Math.random()*6)+"s";d.style.fontSize=(30+Math.random()*40)+"px";document.body.appendChild(d)}
+
+// ---------- menu ----------
+function pillGroup(attr,cb){document.querySelectorAll(`[data-${attr}]`).forEach(b=>b.onclick=()=>{snd.click();document.querySelectorAll(`[data-${attr}]`).forEach(x=>x.classList.remove("on"));b.classList.add("on");cb(b.dataset[attr])})}
+pillGroup("mode",v=>{S.mode=v;$("teamsBox").style.display=v=="teams"?"":"none";$("classBox").style.display=v=="class"?"":"none"});
+pillGroup("tc",v=>{S.tc=+v;drawNames()});
+pillGroup("rule",v=>S.rule=v);
+pillGroup("inp",v=>S.inp=v);
+pillGroup("t",v=>{S.t=+v;$("customT").value=""});
+$("customT").oninput=e=>{const v=+e.target.value;if(v>=2){S.t=v;document.querySelectorAll("[data-t]").forEach(x=>x.classList.remove("on"))}};
+function drawNames(){$("teamNames").innerHTML="";for(let i=0;i<S.tc;i++){const inp=document.createElement("input");inp.type="text";inp.value=S.names[i];inp.style.borderColor=TEAMCOL[i];inp.style.width="180px";inp.oninput=e=>S.names[i]=e.target.value||("Team "+(i+1));$("teamNames").appendChild(inp)}}
+drawNames();
+function setSound(on){S.sound=on;$("sndMenu").textContent=on?"ON":"OFF";$("sndMenu").classList.toggle("on",on);$("sndBtn").textContent=on?"🔊":"🔇"}
+$("sndMenu").onclick=()=>setSound(!S.sound);
+$("sndBtn").onclick=()=>setSound(!S.sound);
+
+$("startBtn").onclick=()=>{ac();S.lives=Math.max(1,Math.min(5,+$("lives").value||3));S.className=$("className").value||"Our class";newGame();show("game")};
+$("menuBtn").onclick=()=>{stopTimer();show("menu")};
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));$(id).classList.add("active")}
+
+// ---------- game ----------
+function buildKeys(){const k=$("keys");k.innerHTML="";"ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach((c,i)=>{const b=document.createElement("button");b.className="key";b.textContent=c;b.style.background=COLORS[i%COLORS.length];b.onclick=()=>tapLetter(c.toLowerCase());k.appendChild(b)})}
+buildKeys();
+function tapLetter(c){if($("overlay").classList.contains("show")||!$("game").classList.contains("active")||S.inp!="tap")return;accept(null,c)}
+document.addEventListener("keydown",e=>{if(S.inp=="tap"&&/^[a-z]$/i.test(e.key)&&!e.ctrlKey&&!e.metaKey&&document.activeElement.tagName!="INPUT")tapLetter(e.key.toLowerCase())});
+function newGame(){
+  G={chain:[],used:new Set(),need:null,turn:0,stars:0,outs:0,
+     teams:S.mode=="teams"?S.names.slice(0,S.tc).map((n,i)=>({name:n,score:0,lives:S.lives,col:TEAMCOL[i]})):[]};
+  $("ruleBadge").textContent=RULES[S.rule];
+  $("tapBox").style.display=S.inp=="tap"?"":"none";$("typeBox").style.display=S.inp=="type"?"":"none";
+  resetChainUI();renderScores();
+}
+function resetChainUI(){
+  stopTimer();G.chain=[];G.used=new Set();G.need=null;
+  $("chain").innerHTML='<span style="opacity:.5">The word chain appears here…</span>';
+  $("letter").textContent="?";$("secs").textContent="ANY letter";setRing(1);
+  $("lenBadge").textContent="Chain: 0";
+  msg((S.inp=="tap"?"Say the first word, then tap its last letter! ":"Type the first word to begin! ")+(S.mode=="teams"?"("+G.teams[G.turn].name+" first)":""),"#fff");
+  $("word").value="";if(S.inp=="type")$("word").focus();hideJudge();
+}
+function renderScores(){
+  const box=$("scores");box.innerHTML="";
+  if(S.mode=="teams"){
+    G.teams.forEach((t,i)=>{
+      const d=document.createElement("div");d.className="team"+(i==G.turn?" turn":"")+(t.lives<=0?" dead":"");d.style.background=t.col+"55";
+      d.innerHTML=`<div class="nm">${esc(t.name)}</div><div class="hearts">${"❤️".repeat(Math.max(0,t.lives))}${"🖤".repeat(Math.max(0,S.lives-t.lives))}</div>
+      <div class="row" style="justify-content:center;margin:4px 0 0"><button class="sbtn" data-i="${i}" data-d="-1">−</button><span class="sc">${t.score}</span><button class="sbtn" data-i="${i}" data-d="1">+</button></div>`;
+      box.appendChild(d)});
+  }else{
+    const d=document.createElement("div");d.className="team turn";d.style.background="#7873f555";d.style.minWidth="320px";
+    d.innerHTML=`<div class="nm">🏫 ${esc(S.className)}</div><div class="stars">${"⭐".repeat(Math.min(G.stars,15))}${G.stars>15?" +"+(G.stars-15):""}</div>
+    <div class="row" style="justify-content:center;margin:4px 0 0"><button class="sbtn" data-d="-1">−</button><span class="sc">${G.stars} ⭐</span><button class="sbtn" data-d="1">+</button></div>
+    <div style="opacity:.8">Students out: ${G.outs}</div>`;
+    box.appendChild(d);
+  }
+  box.querySelectorAll(".sbtn").forEach(b=>b.onclick=()=>{snd.click();const dd=+b.dataset.d;if(S.mode=="teams"){G.teams[+b.dataset.i].score=Math.max(0,G.teams[+b.dataset.i].score+dd)}else{G.stars=Math.max(0,G.stars+dd)}renderScores()});
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function msg(t,c){const m=$("msg");m.textContent=t;m.style.color=c||"#fff";m.classList.remove("pop");void m.offsetWidth;m.classList.add("pop")}
+
+// ring
+const R=130,CIRC=2*Math.PI*R;$("ring").style.strokeDasharray=CIRC;
+function setRing(frac){$("ring").style.strokeDashoffset=CIRC*(1-frac);$("ring").style.stroke=frac>.5?"#38ef7d":frac>.25?"#ffd86f":"#f45c43"}
+function startTimer(){
+  stopTimer();left=S.t*10;running=true;paused=false;$("pauseBtn").textContent="⏸ Pause";
+  updTimer();
+  timer=setInterval(()=>{if(paused)return;left--;updTimer();if(left%10==0&&left>0)snd.tick(left<=20);if(left<=0){stopTimer();fail("⏰ Time's up!")}},100);
+}
+function updTimer(){const f=left/(S.t*10);setRing(f);$("secs").textContent=Math.ceil(left/10)+" s";$("ringwrap").classList.toggle("urgent",left<=20&&left>0)}
+function stopTimer(){clearInterval(timer);timer=null;running=false;$("ringwrap").classList.remove("urgent")}
+$("pauseBtn").onclick=()=>{if(!running)return;paused=!paused;$("pauseBtn").textContent=paused?"▶ Resume":"⏸ Pause";msg(paused?"⏸ Paused":"Go!","#ffd86f")};
+
+// submit
+$("word").addEventListener("keydown",e=>{if(e.key=="Enter")submit()});
+$("okBtn").onclick=submit;
+function submit(){
+  if(pendingWord)return;
+  const w=$("word").value.trim().toLowerCase().replace(/[^a-z]/g,"");
+  if(!w)return;
+  $("word").value="";
+  if(G.need&&w[0]!=G.need){fail(`"${w}" doesn't start with ${G.need.toUpperCase()}!`);return}
+  if(G.used.has(w)){fail(`"${w}" was already used!`);return}
+  if(S.rule=="long"&&w.length<5){fail(`"${w}" has only ${w.length} letters (need 5+)!`);return}
+  const list=S.rule=="animals"?ANIMALS:S.rule=="food"?FOOD:null;
+  if(list&&!list.includes(w)&&!list.includes(w.replace(/s$/,""))){
+    // let teacher decide
+    pendingWord=w;paused=true;msg(`"${w}" — is it ${S.rule=="animals"?"an animal":"a food"}?`,"#ffd86f");$("judge").classList.add("show");return;
+  }
+  accept(w);
+}
+$("accBtn").onclick=()=>{const w=pendingWord;hideJudge();accept(w)};
+$("rejBtn").onclick=()=>{const w=pendingWord;hideJudge();fail(`"${w}" is not ${S.rule=="animals"?"an animal":"a food"}!`)};
+function hideJudge(){pendingWord=null;$("judge").classList.remove("show");paused=false}
+
+function accept(w,last){
+  snd.ok();
+  if(w){G.used.add(w);G.chain.push(w);addBubble(w);G.need=w[w.length-1];}
+  else{G.chain.push("…"+last);addLetterBubble(last);G.need=last;}
+  const L=$("letter");L.textContent=G.need.toUpperCase();L.classList.remove("pop");void L.offsetWidth;L.classList.add("pop");
+  $("lenBadge").textContent="Chain: "+G.chain.length;
+  const praise=["Great!","Awesome!","Nice one!","Super!","Brilliant!","Wow!","Excellent!"];
+  if(S.mode=="teams"){G.teams[G.turn].score++;nextTeam();msg(`${praise[Math.random()*praise.length|0]} Next: ${G.teams[G.turn].name} → ${G.need.toUpperCase()}`,"#6effb4")}
+  else{G.stars++;msg(`${praise[Math.random()*praise.length|0]} ⭐ Next student → ${G.need.toUpperCase()}`,"#6effb4")}
+  renderScores();startTimer();if(S.inp=="type")$("word").focus();
+}
+function addLetterBubble(c){
+  if(G.chain.length==1)$("chain").innerHTML="";
+  if(G.chain.length>1){const a=document.createElement("span");a.className="arrow";a.textContent="➜";$("chain").appendChild(a)}
+  const b=document.createElement("span");b.className="bub";b.style.background=COLORS[(G.chain.length-1)%COLORS.length];
+  b.style.transform=`rotate(${(Math.random()*8-4).toFixed(1)}deg)`;
+  b.innerHTML=`🗣️ ${G.chain.length} … <b>${c.toUpperCase()}</b>`;
+  $("chain").appendChild(b);$("chain").scrollTop=99999;
+}
+function addBubble(w){
+  if(G.chain.length==1)$("chain").innerHTML="";
+  if(G.chain.length>1){const a=document.createElement("span");a.className="arrow";a.textContent="➜";$("chain").appendChild(a)}
+  const b=document.createElement("span");b.className="bub";b.style.background=COLORS[(G.chain.length-1)%COLORS.length];
+  b.style.transform=`rotate(${(Math.random()*8-4).toFixed(1)}deg)`;
+  b.innerHTML=`<span class="first">${esc(w[0].toUpperCase())}</span>${esc(w.slice(1,-1))}<b>${esc(w.length>1?w[w.length-1]:"")}</b>`;
+  $("chain").appendChild(b);$("chain").scrollTop=99999;
+}
+function nextTeam(){if(S.mode!="teams")return;let n=G.teams.length;for(let k=1;k<=n;k++){const j=(G.turn+k)%n;if(G.teams[j].lives>0){G.turn=j;return}}}
+function alive(){return G.teams.filter(t=>t.lives>0)}
+
+function fail(why){
+  stopTimer();snd.buzz();
+  let big="OUT!",after=null;
+  if(S.mode=="teams"){
+    const t=G.teams[G.turn];t.lives--;
+    big=t.lives<=0?`💥 ${t.name} OUT!`:`💔 ${t.name}`;
+    why+= t.lives>0?` (${t.lives} ${t.lives==1?"life":"lives"} left)`:"";
+    nextTeam();
+    if(alive().length<=1){after=()=>winner(alive()[0])}
+  }else{G.outs++;big="💥 OUT!";why+=" Sit down! Next student…"}
+  renderScores();
+  overlay(big,why,after);
+}
+function overlay(big,why,after){
+  $("ovBig").textContent=big;$("ovWhy").textContent=why;$("overlay").classList.add("show");
+  $("ovBtn").textContent=after?"🏆 See winner":"Continue ▶";
+  $("ovBtn").onclick=()=>{$("overlay").classList.remove("show");if(after){after();return}
+    if(S.mode=="teams")msg(`${G.teams[G.turn].name}'s turn → ${G.need?G.need.toUpperCase():"any letter"}`,"#ffd86f");
+    else msg(`Next student → ${G.need?G.need.toUpperCase():"any letter"}`,"#ffd86f");
+    if(G.need)startTimer();$("word").focus()};
+}
+function winner(t){
+  snd.win();confetti();
+  $("ovBig").textContent="🏆 "+(t?t.name:"")+" WINS! 🏆";
+  $("ovWhy").textContent=`Last team standing! Chain length: ${G.chain.length} words`;
+  $("overlay").classList.add("show");$("ovBtn").textContent="🔄 Play again";
+  $("ovBtn").onclick=()=>{$("overlay").classList.remove("show");newGame()};
+}
+function confetti(){for(let i=0;i<120;i++){const c=document.createElement("div");c.className="confetti";c.style.left=Math.random()*100+"vw";c.style.background=COLORS[i%COLORS.length];c.style.animationDuration=(2+Math.random()*2.5)+"s";c.style.animationDelay=Math.random()*.8+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5500)}}
+
+$("outBtn").onclick=()=>fail("Teacher says: OUT!");
+$("skipBtn").onclick=()=>{ // pick a new random easy letter if stuck (e.g. X)
+  const easy="abcdefghlmnprstw";G.need=easy[Math.random()*easy.length|0];
+  $("letter").textContent=G.need.toUpperCase();snd.click();msg("New letter: "+G.need.toUpperCase(),"#ffd86f");startTimer();$("word").focus()};
+$("newBtn").onclick=()=>{snd.click();resetChainUI()};
+// keyboard: Space toggles pause when not typing
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&$("overlay").classList.contains("show"))$("ovBtn").click()});
+</script>
+</body>
+</html>

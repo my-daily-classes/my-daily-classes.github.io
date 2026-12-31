@@ -1,5 +1,5 @@
 const DATA={
-"updated": "31 Dec 2026, 17:12",
+"updated": "31 Dec 2026, 19:01",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -11512,11 +11512,18 @@ const DATA={
 "words": "father, mother, sister, brother, grandfather, grandmother",
 "f": {
 "game": "lessons/PRI1-0014_u7l1/game.html",
-"slides": "lessons/PRI1-0014_u7l1/slides.html",
+"slides": "lessons/PRI1-0014_u7l1/deck/index.html",
 "answers": "lessons/PRI1-0014_u7l1/answers.html",
 "ws": "lessons/PRI1-0014_u7l1/worksheet.pdf",
-"docx": "lessons/PRI1-0014_u7l1/worksheet.docx"
+"docx": "lessons/PRI1-0014_u7l1/worksheet.docx",
+"pptx": "lessons/PRI1-0014_u7l1/deck/PRI1_U7L1_My_Family.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1-0014_u7l1/deck/Teachers_Guide_PRI1_U7L1.docx"
+]
+],
 "em": [
 "👨",
 "👩",

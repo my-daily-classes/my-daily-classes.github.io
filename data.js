@@ -1,5 +1,5 @@
 const DATA={
-"updated": "31 Dec 2026, 19:01",
+"updated": "31 Dec 2026, 20:04",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -10532,11 +10532,18 @@ const DATA={
 "words": "listen, spell, picture, different, answer, story, number, clock",
 "f": {
 "game": "lessons/PRI5_prep/game.html",
-"slides": "lessons/PRI5_prep/slides.html",
+"slides": "lessons/PRI5_prep/deck/index.html",
 "answers": "lessons/PRI5_prep/answers.html",
 "ws": "lessons/PRI5_prep/worksheet.pdf",
-"docx": "lessons/PRI5_prep/worksheet.docx"
+"docx": "lessons/PRI5_prep/worksheet.docx",
+"pptx": "lessons/PRI5_prep/deck/PRI5_PREP_Exam_Heroes_Listening_Speaking.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_prep/deck/Teachers_Guide_PRI5_PREP_Exam_Heroes_Listening_Speaking.docx"
+]
+],
 "em": [
 "👂",
 "🔤",
@@ -10552,11 +10559,18 @@ const DATA={
 "words": "tall, short, pretty, handsome, old, young",
 "f": {
 "game": "lessons/PRI3_u5l1/game.html",
-"slides": "lessons/PRI3_u5l1/slides.html",
+"slides": "lessons/PRI3_u5l1/deck/index.html",
 "answers": "lessons/PRI3_u5l1/answers.html",
 "ws": "lessons/PRI3_u5l1/worksheet.pdf",
-"docx": "lessons/PRI3_u5l1/worksheet.docx"
+"docx": "lessons/PRI3_u5l1/worksheet.docx",
+"pptx": "lessons/PRI3_u5l1/deck/PRI3_U5L1_Appearance_Is_He_Tall.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI3_u5l1/deck/Teachers_Guide_PRI3_U5L1_Appearance_Is_He_Tall.docx"
+]
+],
 "em": [
 "🦒",
 "🐧",
@@ -10572,11 +10586,18 @@ const DATA={
 "words": "grateful, mind, relax, suggest, tired",
 "f": {
 "game": "lessons/SECF_u7l3/game.html",
-"slides": "lessons/SECF_u7l3/slides.html",
+"slides": "lessons/SECF_u7l3/deck/index.html",
 "answers": "lessons/SECF_u7l3/answers.html",
 "ws": "lessons/SECF_u7l3/worksheet.pdf",
-"docx": "lessons/SECF_u7l3/worksheet.docx"
+"docx": "lessons/SECF_u7l3/worksheet.docx",
+"pptx": "lessons/SECF_u7l3/deck/SECF_U7L3_A_Healthy_Mind.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u7l3/deck/Teachers_Guide_SECF_U7L3_A_Healthy_Mind.docx"
+]
+],
 "em": [
 "🙏",
 "🧠",
@@ -10592,11 +10613,18 @@ const DATA={
 "words": "family, mummy, daddy, sister, grandma, grandpa, ball, doll, teddy, red, blue, yellow, green, purple, orange",
 "f": {
 "game": "lessons/KDG1_rw2/game.html",
-"slides": "lessons/KDG1_rw2/slides.html",
+"slides": "lessons/KDG1_rw2/deck/index.html",
 "answers": "lessons/KDG1_rw2/answers.html",
 "ws": "lessons/KDG1_rw2/worksheet.pdf",
-"docx": "lessons/KDG1_rw2/worksheet.docx"
+"docx": "lessons/KDG1_rw2/worksheet.docx",
+"pptx": "lessons/KDG1_rw2/deck/KDG1_RW2_Hello_This_Is_My_Family.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG1_rw2/deck/Teachers_Guide_KDG1_RW2_Hello_This_Is_My_Family.docx"
+]
+],
 "em": [
 "👩",
 "👨",
@@ -10612,11 +10640,18 @@ const DATA={
 "words": "head, ears, mouth, eyes, nose, neck, big, small",
 "f": {
 "game": "lessons/PRI1_u8l2/game.html",
-"slides": "lessons/PRI1_u8l2/slides.html",
+"slides": "lessons/PRI1_u8l2/deck/index.html",
 "answers": "lessons/PRI1_u8l2/answers.html",
 "ws": "lessons/PRI1_u8l2/worksheet.pdf",
-"docx": "lessons/PRI1_u8l2/worksheet.docx"
+"docx": "lessons/PRI1_u8l2/worksheet.docx",
+"pptx": "lessons/PRI1_u8l2/deck/PRI1_U8L2_My_Face.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u8l2/deck/Teachers_Guide_PRI1_U8L2_My_Face.docx"
+]
+],
 "em": [
 "👂",
 "👄",
@@ -10632,11 +10667,18 @@ const DATA={
 "words": "brush, dentist, floss, teeth, toothache",
 "f": {
 "game": "lessons/SECF_u7l2/game.html",
-"slides": "lessons/SECF_u7l2/slides.html",
+"slides": "lessons/SECF_u7l2/deck/index.html",
 "answers": "lessons/SECF_u7l2/answers.html",
 "ws": "lessons/SECF_u7l2/worksheet.pdf",
-"docx": "lessons/SECF_u7l2/worksheet.docx"
+"docx": "lessons/SECF_u7l2/worksheet.docx",
+"pptx": "lessons/SECF_u7l2/deck/SECF_U7L2_You_Should_Brush_Your_Teeth.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u7l2/deck/Teachers_Guide_SECF_U7L2_You_Should_Brush_Your_Teeth.docx"
+]
+],
 "em": [
 "🪥",
 "👩‍⚕️",
@@ -10652,11 +10694,18 @@ const DATA={
 "words": "pencil, crayon, rubber, ruler, pencil case, notebook, chair, computer, backpack, map",
 "f": {
 "game": "lessons/PRI1_u2l7/game.html",
-"slides": "lessons/PRI1_u2l7/slides.html",
+"slides": "lessons/PRI1_u2l7/deck/index.html",
 "answers": "lessons/PRI1_u2l7/answers.html",
 "ws": "lessons/PRI1_u2l7/worksheet.pdf",
-"docx": "lessons/PRI1_u2l7/worksheet.docx"
+"docx": "lessons/PRI1_u2l7/worksheet.docx",
+"pptx": "lessons/PRI1_u2l7/deck/PRI1_U2L7_Unit_2_Test_Day_My_Classroom.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u2l7/deck/Teachers_Guide_PRI1_U2L7_Unit_2_Test_Day_My_Classroom.docx"
+]
+],
 "em": [
 "✏️",
 "🖍️",
@@ -10672,11 +10721,18 @@ const DATA={
 "words": "kebabs, curry, dim sum, bulgogi, rice noodles, fish and chips, pasta, tacos",
 "f": {
 "game": "lessons/PRI5_u5l2/game.html",
-"slides": "lessons/PRI5_u5l2/slides.html",
+"slides": "lessons/PRI5_u5l2/deck/index.html",
 "answers": "lessons/PRI5_u5l2/answers.html",
 "ws": "lessons/PRI5_u5l2/worksheet.pdf",
-"docx": "lessons/PRI5_u5l2/worksheet.docx"
+"docx": "lessons/PRI5_u5l2/worksheet.docx",
+"pptx": "lessons/PRI5_u5l2/deck/PRI5_U5L2_International_Foods.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_u5l2/deck/Teachers_Guide_PRI5_U5L2_International_Foods.docx"
+]
+],
 "em": [
 "🍢",
 "🍛",
@@ -10692,11 +10748,18 @@ const DATA={
 "words": "bedroom, bathroom, living room, kitchen, bed, bath, sofa, fridge",
 "f": {
 "game": "lessons/KDG2_u6l1/game.html",
-"slides": "lessons/KDG2_u6l1/slides.html",
+"slides": "lessons/KDG2_u6l1/deck/index.html",
 "answers": "lessons/KDG2_u6l1/answers.html",
 "ws": "lessons/KDG2_u6l1/worksheet.pdf",
-"docx": "lessons/KDG2_u6l1/worksheet.docx"
+"docx": "lessons/KDG2_u6l1/worksheet.docx",
+"pptx": "lessons/KDG2_u6l1/deck/KDG2_U6L1_My_House.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u6l1/deck/Teachers_Guide_KDG2_U6L1_My_House.docx"
+]
+],
 "em": [
 "🛏️",
 "🚿",
@@ -10712,11 +10775,18 @@ const DATA={
 "words": "wake up early, speak quietly, speak loudly, walk slowly, walk quickly, read the newspaper, play board games, draw pictures, go for a walk",
 "f": {
 "game": "lessons/PRI5_u4l7/game.html",
-"slides": "lessons/PRI5_u4l7/slides.html",
+"slides": "lessons/PRI5_u4l7/deck/index.html",
 "answers": "lessons/PRI5_u4l7/answers.html",
 "ws": "lessons/PRI5_u4l7/worksheet.pdf",
-"docx": "lessons/PRI5_u4l7/worksheet.docx"
+"docx": "lessons/PRI5_u4l7/worksheet.docx",
+"pptx": "lessons/PRI5_u4l7/deck/PRI5_U4L7_Unit_4_Test_Day_Habits_and_Free_Time.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_u4l7/deck/Teachers_Guide_PRI5_U4L7_Unit_4_Test_Day_Habits_and_Fre.docx"
+]
+],
 "em": [
 "🌅",
 "🤫",
@@ -10732,11 +10802,18 @@ const DATA={
 "words": "weave, goddess, proud, contest, thread, spider, web, angry, sorry",
 "f": {
 "game": "lessons/PRI6_arachne/game.html",
-"slides": "lessons/PRI6_arachne/slides.html",
+"slides": "lessons/PRI6_arachne/deck/index.html",
 "answers": "lessons/PRI6_arachne/answers.html",
 "ws": "lessons/PRI6_arachne/worksheet.pdf",
-"docx": "lessons/PRI6_arachne/worksheet.docx"
+"docx": "lessons/PRI6_arachne/worksheet.docx",
+"pptx": "lessons/PRI6_arachne/deck/PRI6_ARACHNE_Arachne_and_Athena.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6_arachne/deck/Teachers_Guide_PRI6_ARACHNE_Arachne_and_Athena.docx"
+]
+],
 "em": [
 "🧵",
 "👸",
@@ -10752,11 +10829,18 @@ const DATA={
 "words": "queen, quiet, van, violin, water, window, yes, no",
 "f": {
 "game": "lessons/KDG2_u6l4/game.html",
-"slides": "lessons/KDG2_u6l4/slides.html",
+"slides": "lessons/KDG2_u6l4/deck/index.html",
 "answers": "lessons/KDG2_u6l4/answers.html",
 "ws": "lessons/KDG2_u6l4/worksheet.pdf",
-"docx": "lessons/KDG2_u6l4/worksheet.docx"
+"docx": "lessons/KDG2_u6l4/worksheet.docx",
+"pptx": "lessons/KDG2_u6l4/deck/KDG2_U6L4_Sounds_qu_v_w.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u6l4/deck/Teachers_Guide_KDG2_U6L4_Sounds_qu_v_w.docx"
+]
+],
 "em": [
 "👸",
 "🤫",
@@ -10772,11 +10856,18 @@ const DATA={
 "words": "cow, beans, beanstalk, castle, giant, gold, hen, axe",
 "f": {
 "game": "lessons/PRI3_jack/game.html",
-"slides": "lessons/PRI3_jack/slides.html",
+"slides": "lessons/PRI3_jack/deck/index.html",
 "answers": "lessons/PRI3_jack/answers.html",
 "ws": "lessons/PRI3_jack/worksheet.pdf",
-"docx": "lessons/PRI3_jack/worksheet.docx"
+"docx": "lessons/PRI3_jack/worksheet.docx",
+"pptx": "lessons/PRI3_jack/deck/PRI3_JACK_Jack_and_the_Beanstalk.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI3_jack/deck/Teachers_Guide_PRI3_JACK_Jack_and_the_Beanstalk.docx"
+]
+],
 "em": [
 "🐄",
 "🫘",
@@ -10792,11 +10883,18 @@ const DATA={
 "words": "ambulance, blood, chemist's, doctor, nurse, exercise, fall over, temperature, x-ray, accident, appointment, cut, ill, well, cold, earache, headache, stomach ache",
 "f": {
 "game": "lessons/SECF_u7l1/game.html",
-"slides": "lessons/SECF_u7l1/slides.html",
+"slides": "lessons/SECF_u7l1/deck/index.html",
 "answers": "lessons/SECF_u7l1/answers.html",
 "ws": "lessons/SECF_u7l1/worksheet.pdf",
-"docx": "lessons/SECF_u7l1/worksheet.docx"
+"docx": "lessons/SECF_u7l1/worksheet.docx",
+"pptx": "lessons/SECF_u7l1/deck/SECF_U7L1_Health_What_s_the_Matter.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u7l1/deck/Teachers_Guide_SECF_U7L1_Health_What_s_the_Matter.docx"
+]
+],
 "em": [
 "🚑",
 "🩸",
@@ -10812,11 +10910,18 @@ const DATA={
 "words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, orange, pen",
 "f": {
 "game": "lessons/KDG1_u4l8/game.html",
-"slides": "lessons/KDG1_u4l8/slides.html",
+"slides": "lessons/KDG1_u4l8/deck/index.html",
 "answers": "lessons/KDG1_u4l8/answers.html",
 "ws": "lessons/KDG1_u4l8/worksheet.pdf",
-"docx": "lessons/KDG1_u4l8/worksheet.docx"
+"docx": "lessons/KDG1_u4l8/worksheet.docx",
+"pptx": "lessons/KDG1_u4l8/deck/KDG1_U4L8_Unit_4_Review_My_Family.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG1_u4l8/deck/Teachers_Guide_KDG1_U4L8_Unit_4_Review_My_Family.docx"
+]
+],
 "em": [
 "👩",
 "👨",
@@ -10832,11 +10937,18 @@ const DATA={
 "words": "mother, father, sister, brother, grandmother, grandfather, swim, drive, cook, read, wink, ride a bike",
 "f": {
 "game": "lessons/PRI1_u7l7/game.html",
-"slides": "lessons/PRI1_u7l7/slides.html",
+"slides": "lessons/PRI1_u7l7/deck/index.html",
 "answers": "lessons/PRI1_u7l7/answers.html",
 "ws": "lessons/PRI1_u7l7/worksheet.pdf",
-"docx": "lessons/PRI1_u7l7/worksheet.docx"
+"docx": "lessons/PRI1_u7l7/worksheet.docx",
+"pptx": "lessons/PRI1_u7l7/deck/PRI1_U7L7_Unit_7_Test_Day_What_Can_You_Do.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u7l7/deck/Teachers_Guide_PRI1_U7L7_Unit_7_Test_Day_What_Can_You_D.docx"
+]
+],
 "em": [
 "👩",
 "👨",
@@ -10852,11 +10964,18 @@ const DATA={
 "words": "insect, igloo, nose, nut, sun, snake, hat, horse",
 "f": {
 "game": "lessons/PRI1_u2l5/game.html",
-"slides": "lessons/PRI1_u2l5/slides.html",
+"slides": "lessons/PRI1_u2l5/deck/index.html",
 "answers": "lessons/PRI1_u2l5/answers.html",
 "ws": "lessons/PRI1_u2l5/worksheet.pdf",
-"docx": "lessons/PRI1_u2l5/worksheet.docx"
+"docx": "lessons/PRI1_u2l5/worksheet.docx",
+"pptx": "lessons/PRI1_u2l5/deck/PRI1_U2L5_Phonics_i_n_s_h.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u2l5/deck/Teachers_Guide_PRI1_U2L5_Phonics_i_n_s_h.docx"
+]
+],
 "em": [
 "🐞",
 "❄️",
@@ -10872,11 +10991,18 @@ const DATA={
 "words": "echo, handsome, forest, repeat, pool, reflection, lonely, flower",
 "f": {
 "game": "lessons/PRI5_echo/game.html",
-"slides": "lessons/PRI5_echo/slides.html",
+"slides": "lessons/PRI5_echo/deck/index.html",
 "answers": "lessons/PRI5_echo/answers.html",
 "ws": "lessons/PRI5_echo/worksheet.pdf",
-"docx": "lessons/PRI5_echo/worksheet.docx"
+"docx": "lessons/PRI5_echo/worksheet.docx",
+"pptx": "lessons/PRI5_echo/deck/PRI5_ECHO_Echo_and_Narcissus.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_echo/deck/Teachers_Guide_PRI5_ECHO_Echo_and_Narcissus.docx"
+]
+],
 "em": [
 "🤴",
 "🌲",
@@ -10892,11 +11018,18 @@ const DATA={
 "words": "rabbit, mouse, ant, spider, bee, flower, tree, sky, butterfly, caterpillar",
 "f": {
 "game": "lessons/KDG2_u5l8/game.html",
-"slides": "lessons/KDG2_u5l8/slides.html",
+"slides": "lessons/KDG2_u5l8/deck/index.html",
 "answers": "lessons/KDG2_u5l8/answers.html",
 "ws": "lessons/KDG2_u5l8/worksheet.pdf",
-"docx": "lessons/KDG2_u5l8/worksheet.docx"
+"docx": "lessons/KDG2_u5l8/worksheet.docx",
+"pptx": "lessons/KDG2_u5l8/deck/KDG2_U5L8_Count_from_1_to_15.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u5l8/deck/Teachers_Guide_KDG2_U5L8_Count_from_1_to_15.docx"
+]
+],
 "em": [
 "🐰",
 "🐭",
@@ -10912,11 +11045,18 @@ const DATA={
 "words": "doctor, police officer, firefighter, bus driver, book, ball, cat, table",
 "f": {
 "game": "lessons/PRI2_prep/game.html",
-"slides": "lessons/PRI2_prep/slides.html",
+"slides": "lessons/PRI2_prep/deck/index.html",
 "answers": "lessons/PRI2_prep/answers.html",
 "ws": "lessons/PRI2_prep/worksheet.pdf",
-"docx": "lessons/PRI2_prep/worksheet.docx"
+"docx": "lessons/PRI2_prep/worksheet.docx",
+"pptx": "lessons/PRI2_prep/deck/PRI2_PREP_Exam_Heroes_Listen_and_Speak.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI2_prep/deck/Teachers_Guide_PRI2_PREP_Exam_Heroes_Listen_and_Speak.docx"
+]
+],
 "em": [
 "👩‍⚕️",
 "👮",
@@ -10932,11 +11072,18 @@ const DATA={
 "words": "leisure, school-aged, survey, half, quarter, quite",
 "f": {
 "game": "lessons/PRI5_u4l5/game.html",
-"slides": "lessons/PRI5_u4l5/slides.html",
+"slides": "lessons/PRI5_u4l5/deck/index.html",
 "answers": "lessons/PRI5_u4l5/answers.html",
 "ws": "lessons/PRI5_u4l5/worksheet.pdf",
-"docx": "lessons/PRI5_u4l5/worksheet.docx"
+"docx": "lessons/PRI5_u4l5/worksheet.docx",
+"pptx": "lessons/PRI5_u4l5/deck/PRI5_U4L5_A_Survey_about_Free_Time.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_u4l5/deck/Teachers_Guide_PRI5_U4L5_A_Survey_about_Free_Time.docx"
+]
+],
 "em": [
 "🏖️",
 "🎒",
@@ -10952,11 +11099,18 @@ const DATA={
 "words": "bedroom, bathroom, living room, kitchen",
 "f": {
 "game": "lessons/KDG2_u6l2/game.html",
-"slides": "lessons/KDG2_u6l2/slides.html",
+"slides": "lessons/KDG2_u6l2/deck/index.html",
 "answers": "lessons/KDG2_u6l2/answers.html",
 "ws": "lessons/KDG2_u6l2/worksheet.pdf",
-"docx": "lessons/KDG2_u6l2/worksheet.docx"
+"docx": "lessons/KDG2_u6l2/worksheet.docx",
+"pptx": "lessons/KDG2_u6l2/deck/KDG2_U6L2_Where_s_Coco.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u6l2/deck/Teachers_Guide_KDG2_U6L2_Where_s_Coco.docx"
+]
+],
 "em": [
 "🛏️",
 "🚿",
@@ -10972,11 +11126,18 @@ const DATA={
 "words": "listen, speak, smile, question, answer, picture, market, job",
 "f": {
 "game": "lessons/PRI3_speak/game.html",
-"slides": "lessons/PRI3_speak/slides.html",
+"slides": "lessons/PRI3_speak/deck/index.html",
 "answers": "lessons/PRI3_speak/answers.html",
 "ws": "lessons/PRI3_speak/worksheet.pdf",
-"docx": "lessons/PRI3_speak/worksheet.docx"
+"docx": "lessons/PRI3_speak/worksheet.docx",
+"pptx": "lessons/PRI3_speak/deck/PRI3_SPEAK_Speaking_Test_Heroes.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI3_speak/deck/Teachers_Guide_PRI3_SPEAK_Speaking_Test_Heroes.docx"
+]
+],
 "em": [
 "👂",
 "😊",
@@ -10992,11 +11153,18 @@ const DATA={
 "words": "sticker, slogan, logo, save, recycle, reuse, plant, turn off",
 "f": {
 "game": "lessons/SECF_p3/game.html",
-"slides": "lessons/SECF_p3/slides.html",
+"slides": "lessons/SECF_p3/deck/index.html",
 "answers": "lessons/SECF_p3/answers.html",
 "ws": "lessons/SECF_p3/worksheet.pdf",
-"docx": "lessons/SECF_p3/worksheet.docx"
+"docx": "lessons/SECF_p3/worksheet.docx",
+"pptx": "lessons/SECF_p3/deck/SECF_P3_Eco_Day_Sticker.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_p3/deck/Teachers_Guide_SECF_P3_Eco_Day_Sticker.docx"
+]
+],
 "em": [
 "🏷️",
 "💬",
@@ -11012,11 +11180,18 @@ const DATA={
 "words": "mummy, daddy, brother, sister, grandma, grandpa",
 "f": {
 "game": "lessons/KDG1_u4l6/game.html",
-"slides": "lessons/KDG1_u4l6/slides.html",
+"slides": "lessons/KDG1_u4l6/deck/index.html",
 "answers": "lessons/KDG1_u4l6/answers.html",
 "ws": "lessons/KDG1_u4l6/worksheet.pdf",
-"docx": "lessons/KDG1_u4l6/worksheet.docx"
+"docx": "lessons/KDG1_u4l6/worksheet.docx",
+"pptx": "lessons/KDG1_u4l6/deck/KDG1_U4L6_Story_Time_My_Family.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG1_u4l6/deck/Teachers_Guide_KDG1_U4L6_Story_Time_My_Family.docx"
+]
+],
 "em": [
 "👩",
 "👨",
@@ -11032,11 +11207,18 @@ const DATA={
 "words": "ball, bird, fish, fast, yo-yo, yellow, zebra, zoo, superhero, dream",
 "f": {
 "game": "lessons/PRI1_u7l5/game.html",
-"slides": "lessons/PRI1_u7l5/slides.html",
+"slides": "lessons/PRI1_u7l5/deck/index.html",
 "answers": "lessons/PRI1_u7l5/answers.html",
 "ws": "lessons/PRI1_u7l5/worksheet.pdf",
-"docx": "lessons/PRI1_u7l5/worksheet.docx"
+"docx": "lessons/PRI1_u7l5/worksheet.docx",
+"pptx": "lessons/PRI1_u7l5/deck/PRI1_U7L5_Phonics_b_f_y_z.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u7l5/deck/Teachers_Guide_PRI1_U7L5_Phonics_b_f_y_z.docx"
+]
+],
 "em": [
 "⚽",
 "🐦",
@@ -11052,11 +11234,18 @@ const DATA={
 "words": "bank, museum, post office, supermarket, cinema, gym, train station, castle, empty, busy",
 "f": {
 "game": "lessons/SECF_u6l7/game.html",
-"slides": "lessons/SECF_u6l7/slides.html",
+"slides": "lessons/SECF_u6l7/deck/index.html",
 "answers": "lessons/SECF_u6l7/answers.html",
 "ws": "lessons/SECF_u6l7/worksheet.pdf",
-"docx": "lessons/SECF_u6l7/worksheet.docx"
+"docx": "lessons/SECF_u6l7/worksheet.docx",
+"pptx": "lessons/SECF_u6l7/deck/SECF_U6L7_Unit_6_Review_City_Challenge.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u6l7/deck/Teachers_Guide_SECF_U6L7_Unit_6_Review_City_Challenge.docx"
+]
+],
 "em": [
 "🏦",
 "🏛️",
@@ -11072,11 +11261,18 @@ const DATA={
 "words": "monkey, mouse, milk, map, nose, nut, notebook, net",
 "f": {
 "game": "lessons/PRI1_u2l3/game.html",
-"slides": "lessons/PRI1_u2l3/slides.html",
+"slides": "lessons/PRI1_u2l3/deck/index.html",
 "answers": "lessons/PRI1_u2l3/answers.html",
 "ws": "lessons/PRI1_u2l3/worksheet.pdf",
-"docx": "lessons/PRI1_u2l3/worksheet.docx"
+"docx": "lessons/PRI1_u2l3/worksheet.docx",
+"pptx": "lessons/PRI1_u2l3/deck/PRI1_U2L3_Story_Time_m_and_n.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u2l3/deck/Teachers_Guide_PRI1_U2L3_Story_Time_m_and_n.docx"
+]
+],
 "em": [
 "🐵",
 "🐭",
@@ -11092,11 +11288,18 @@ const DATA={
 "words": "cereal, fried rice, sour, spicy, walk quickly, speak quietly, play board games, once a week",
 "f": {
 "game": "lessons/PRI5_lrw/game.html",
-"slides": "lessons/PRI5_lrw/slides.html",
+"slides": "lessons/PRI5_lrw/deck/index.html",
 "answers": "lessons/PRI5_lrw/answers.html",
 "ws": "lessons/PRI5_lrw/worksheet.pdf",
-"docx": "lessons/PRI5_lrw/worksheet.docx"
+"docx": "lessons/PRI5_lrw/worksheet.docx",
+"pptx": "lessons/PRI5_lrw/deck/PRI5_LRW_Test_Day_Warm_up_Units_3_and_4.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_lrw/deck/Teachers_Guide_PRI5_LRW_Test_Day_Warm_up_Units_3_and_4.docx"
+]
+],
 "em": [
 "🥣",
 "🍚",
@@ -11112,11 +11315,18 @@ const DATA={
 "words": "introduce, describe, compare, opinion, reason, example, suggest, agree",
 "f": {
 "game": "lessons/PRI6_prep/game.html",
-"slides": "lessons/PRI6_prep/slides.html",
+"slides": "lessons/PRI6_prep/deck/index.html",
 "answers": "lessons/PRI6_prep/answers.html",
 "ws": "lessons/PRI6_prep/worksheet.pdf",
-"docx": "lessons/PRI6_prep/worksheet.docx"
+"docx": "lessons/PRI6_prep/worksheet.docx",
+"pptx": "lessons/PRI6_prep/deck/PRI6_PREP_Exam_Heroes_Say_More.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6_prep/deck/Teachers_Guide_PRI6_PREP_Exam_Heroes_Say_More.docx"
+]
+],
 "em": [
 "👋",
 "🖼️",
@@ -11132,11 +11342,18 @@ const DATA={
 "words": "doctor, chef, teacher, nurse, bus driver, student, farmer, firefighter, police officer, vet",
 "f": {
 "game": "lessons/PRI2_u4l7/game.html",
-"slides": "lessons/PRI2_u4l7/slides.html",
+"slides": "lessons/PRI2_u4l7/deck/index.html",
 "answers": "lessons/PRI2_u4l7/answers.html",
 "ws": "lessons/PRI2_u4l7/worksheet.pdf",
-"docx": "lessons/PRI2_u4l7/worksheet.docx"
+"docx": "lessons/PRI2_u4l7/worksheet.docx",
+"pptx": "lessons/PRI2_u4l7/deck/PRI2_U4L7_Unit_4_Test_Day_am_is_are.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI2_u4l7/deck/Teachers_Guide_PRI2_U4L7_Unit_4_Test_Day_am_is_are.docx"
+]
+],
 "em": [
 "👨‍⚕️",
 "👨‍🍳",
@@ -11152,11 +11369,18 @@ const DATA={
 "words": "hold up, clever, whisper, parrot, once a week, twice a week, three times a month",
 "f": {
 "game": "lessons/PRI5_u4l3/game.html",
-"slides": "lessons/PRI5_u4l3/slides.html",
+"slides": "lessons/PRI5_u4l3/deck/index.html",
 "answers": "lessons/PRI5_u4l3/answers.html",
 "ws": "lessons/PRI5_u4l3/worksheet.pdf",
-"docx": "lessons/PRI5_u4l3/worksheet.docx"
+"docx": "lessons/PRI5_u4l3/worksheet.docx",
+"pptx": "lessons/PRI5_u4l3/deck/PRI5_U4L3_Story_Day_Show_and_Tell.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_u4l3/deck/Teachers_Guide_PRI5_U4L3_Story_Day_Show_and_Tell.docx"
+]
+],
 "em": [
 "🙌",
 "🧠",
@@ -11172,11 +11396,18 @@ const DATA={
 "words": "equipment, safety, adventurous, play catch, go skating, chat online, rock climbing, rafting, explore a cave",
 "f": {
 "game": "lessons/PRI6_r2/game.html",
-"slides": "lessons/PRI6_r2/slides.html",
+"slides": "lessons/PRI6_r2/deck/index.html",
 "answers": "lessons/PRI6_r2/answers.html",
 "ws": "lessons/PRI6_r2/worksheet.pdf",
-"docx": "lessons/PRI6_r2/worksheet.docx"
+"docx": "lessons/PRI6_r2/worksheet.docx",
+"pptx": "lessons/PRI6_r2/deck/PRI6_R2_Review_2_Stay_Safe_Be_Adventurous.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6_r2/deck/Teachers_Guide_PRI6_R2_Review_2_Stay_Safe_Be_Adventurou.docx"
+]
+],
 "em": [
 "⛑️",
 "🦺",
@@ -11192,11 +11423,18 @@ const DATA={
 "words": "fox, fish, umbrella, up, jam, juice, bee, ball",
 "f": {
 "game": "lessons/KDG2_u5l4/game.html",
-"slides": "lessons/KDG2_u5l4/slides.html",
+"slides": "lessons/KDG2_u5l4/deck/index.html",
 "answers": "lessons/KDG2_u5l4/answers.html",
 "ws": "lessons/KDG2_u5l4/worksheet.pdf",
-"docx": "lessons/KDG2_u5l4/worksheet.docx"
+"docx": "lessons/KDG2_u5l4/worksheet.docx",
+"pptx": "lessons/KDG2_u5l4/deck/KDG2_U5L4_Sounds_f_u_j_b.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u5l4/deck/Teachers_Guide_KDG2_U5L4_Sounds_f_u_j_b.docx"
+]
+],
 "em": [
 "🦊",
 "🐟",
@@ -11212,11 +11450,18 @@ const DATA={
 "words": "rabbit, mouse, spider, bee, ant, flower, tree, butterfly, caterpillar",
 "f": {
 "game": "lessons/KDG2_u5l9/game.html",
-"slides": "lessons/KDG2_u5l9/slides.html",
+"slides": "lessons/KDG2_u5l9/deck/index.html",
 "answers": "lessons/KDG2_u5l9/answers.html",
 "ws": "lessons/KDG2_u5l9/worksheet.pdf",
-"docx": "lessons/KDG2_u5l9/worksheet.docx"
+"docx": "lessons/KDG2_u5l9/worksheet.docx",
+"pptx": "lessons/KDG2_u5l9/deck/KDG2_U5L9_Unit_5_Party_Let_s_Go_Outside.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u5l9/deck/Teachers_Guide_KDG2_U5L9_Unit_5_Party_Let_s_Go_Outside.docx"
+]
+],
 "em": [
 "🐰",
 "🐭",
@@ -11232,11 +11477,18 @@ const DATA={
 "words": "grapes, watermelon, mushroom, cucumber, cheese, butter, pilot, dentist, postal worker, mechanic",
 "f": {
 "game": "lessons/PRI3_r2/game.html",
-"slides": "lessons/PRI3_r2/slides.html",
+"slides": "lessons/PRI3_r2/deck/index.html",
 "answers": "lessons/PRI3_r2/answers.html",
 "ws": "lessons/PRI3_r2/worksheet.pdf",
-"docx": "lessons/PRI3_r2/worksheet.docx"
+"docx": "lessons/PRI3_r2/worksheet.docx",
+"pptx": "lessons/PRI3_r2/deck/PRI3_R2_Review_2_Market_and_Jobs.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI3_r2/deck/Teachers_Guide_PRI3_R2_Review_2_Market_and_Jobs.docx"
+]
+],
 "em": [
 "🍇",
 "🍉",
@@ -11252,11 +11504,18 @@ const DATA={
 "words": "tour, tour guide, visitor, castle, view, dessert, start, ticket",
 "f": {
 "game": "lessons/SECF_u6l6/game.html",
-"slides": "lessons/SECF_u6l6/slides.html",
+"slides": "lessons/SECF_u6l6/deck/index.html",
 "answers": "lessons/SECF_u6l6/answers.html",
 "ws": "lessons/SECF_u6l6/worksheet.pdf",
-"docx": "lessons/SECF_u6l6/worksheet.docx"
+"docx": "lessons/SECF_u6l6/worksheet.docx",
+"pptx": "lessons/SECF_u6l6/deck/SECF_U6L6_Be_a_Tour_Guide.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u6l6/deck/Teachers_Guide_SECF_U6L6_Be_a_Tour_Guide.docx"
+]
+],
 "em": [
 "🚌",
 "🧑‍🏫",
@@ -11272,11 +11531,18 @@ const DATA={
 "words": "monkey, moon, nose, nut, octopus, orange, pig, pen",
 "f": {
 "game": "lessons/KDG1_u4l4/game.html",
-"slides": "lessons/KDG1_u4l4/slides.html",
+"slides": "lessons/KDG1_u4l4/deck/index.html",
 "answers": "lessons/KDG1_u4l4/answers.html",
 "ws": "lessons/KDG1_u4l4/worksheet.pdf",
-"docx": "lessons/KDG1_u4l4/worksheet.docx"
+"docx": "lessons/KDG1_u4l4/worksheet.docx",
+"pptx": "lessons/KDG1_u4l4/deck/KDG1_U4L4_Sounds_m_n_o_p.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG1_u4l4/deck/Teachers_Guide_KDG1_U4L4_Sounds_m_n_o_p.docx"
+]
+],
 "em": [
 "🐵",
 "🌙",
@@ -11292,11 +11558,18 @@ const DATA={
 "words": "swim, drive, cook, read, wink, ride a bike, egg, elephant",
 "f": {
 "game": "lessons/PRI1_u7l3/game.html",
-"slides": "lessons/PRI1_u7l3/slides.html",
+"slides": "lessons/PRI1_u7l3/deck/index.html",
 "answers": "lessons/PRI1_u7l3/answers.html",
 "ws": "lessons/PRI1_u7l3/worksheet.pdf",
-"docx": "lessons/PRI1_u7l3/worksheet.docx"
+"docx": "lessons/PRI1_u7l3/worksheet.docx",
+"pptx": "lessons/PRI1_u7l3/deck/PRI1_U7L3_Story_Time_Can_You_Swim.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u7l3/deck/Teachers_Guide_PRI1_U7L3_Story_Time_Can_You_Swim.docx"
+]
+],
 "em": [
 "🏊",
 "🚗",
@@ -11312,11 +11585,18 @@ const DATA={
 "words": "city, park, museum, busy, quiet, famous, recycle, clean up",
 "f": {
 "game": "lessons/SECF_u6l5/game.html",
-"slides": "lessons/SECF_u6l5/slides.html",
+"slides": "lessons/SECF_u6l5/deck/index.html",
 "answers": "lessons/SECF_u6l5/answers.html",
 "ws": "lessons/SECF_u6l5/worksheet.pdf",
-"docx": "lessons/SECF_u6l5/worksheet.docx"
+"docx": "lessons/SECF_u6l5/worksheet.docx",
+"pptx": "lessons/SECF_u6l5/deck/SECF_U6L5_My_City_My_Mission.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u6l5/deck/Teachers_Guide_SECF_U6L5_My_City_My_Mission.docx"
+]
+],
 "em": [
 "🏙️",
 "🌳",
@@ -11332,11 +11612,18 @@ const DATA={
 "words": "pencil, crayon, rubber, ruler, pencil case, notebook",
 "f": {
 "game": "lessons/PRI1_u2l1/game.html",
-"slides": "lessons/PRI1_u2l1/slides.html",
+"slides": "lessons/PRI1_u2l1/deck/index.html",
 "answers": "lessons/PRI1_u2l1/answers.html",
 "ws": "lessons/PRI1_u2l1/worksheet.pdf",
-"docx": "lessons/PRI1_u2l1/worksheet.docx"
+"docx": "lessons/PRI1_u2l1/worksheet.docx",
+"pptx": "lessons/PRI1_u2l1/deck/PRI1_U2L1_School_Items.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI1_u2l1/deck/Teachers_Guide_PRI1_U2L1_School_Items.docx"
+]
+],
 "em": [
 "✏️",
 "🖍️",
@@ -11352,11 +11639,18 @@ const DATA={
 "words": "rock climbing, mountain biking, surfing, paragliding, water skiing, rafting, advertisement, information, thrilling",
 "f": {
 "game": "lessons/PRI6_u4l7/game.html",
-"slides": "lessons/PRI6_u4l7/slides.html",
+"slides": "lessons/PRI6_u4l7/deck/index.html",
 "answers": "lessons/PRI6_u4l7/answers.html",
 "ws": "lessons/PRI6_u4l7/worksheet.pdf",
-"docx": "lessons/PRI6_u4l7/worksheet.docx"
+"docx": "lessons/PRI6_u4l7/worksheet.docx",
+"pptx": "lessons/PRI6_u4l7/deck/PRI6_U4L7_Unit_4_Adventure_Challenge.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6_u4l7/deck/Teachers_Guide_PRI6_U4L7_Unit_4_Adventure_Challenge.docx"
+]
+],
 "em": [
 "🧗",
 "🚵",
@@ -11372,11 +11666,18 @@ const DATA={
 "words": "king, ring, sing, wing, duck, sock, rock, truck, sick",
 "f": {
 "game": "lessons/PRI2_u4l5/game.html",
-"slides": "lessons/PRI2_u4l5/slides.html",
+"slides": "lessons/PRI2_u4l5/deck/index.html",
 "answers": "lessons/PRI2_u4l5/answers.html",
 "ws": "lessons/PRI2_u4l5/worksheet.pdf",
-"docx": "lessons/PRI2_u4l5/worksheet.docx"
+"docx": "lessons/PRI2_u4l5/worksheet.docx",
+"pptx": "lessons/PRI2_u4l5/deck/PRI2_U4L5_Sounds_ng_and_ck.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI2_u4l5/deck/Teachers_Guide_PRI2_U4L5_Sounds_ng_and_ck.docx"
+]
+],
 "em": [
 "🤴",
 "💍",
@@ -11392,11 +11693,18 @@ const DATA={
 "words": "wake up early, wake up late, speak quietly, speak loudly, walk slowly, walk quickly",
 "f": {
 "game": "lessons/PRI5_u4l1/game.html",
-"slides": "lessons/PRI5_u4l1/slides.html",
+"slides": "lessons/PRI5_u4l1/deck/index.html",
 "answers": "lessons/PRI5_u4l1/answers.html",
 "ws": "lessons/PRI5_u4l1/worksheet.pdf",
-"docx": "lessons/PRI5_u4l1/worksheet.docx"
+"docx": "lessons/PRI5_u4l1/worksheet.docx",
+"pptx": "lessons/PRI5_u4l1/deck/PRI5_U4L1_Habits_How_Do_You_Do_It.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_u4l1/deck/Teachers_Guide_PRI5_U4L1_Habits_How_Do_You_Do_It.docx"
+]
+],
 "em": [
 "🌅",
 "😴",
@@ -11412,11 +11720,18 @@ const DATA={
 "words": "watch fireworks, climb a mountain, explore a cave, swim in the ocean, ride a horse, go sledging, rafting, skydiving",
 "f": {
 "game": "lessons/PRI6_u4l6/game.html",
-"slides": "lessons/PRI6_u4l6/slides.html",
+"slides": "lessons/PRI6_u4l6/deck/index.html",
 "answers": "lessons/PRI6_u4l6/answers.html",
 "ws": "lessons/PRI6_u4l6/worksheet.pdf",
-"docx": "lessons/PRI6_u4l6/worksheet.docx"
+"docx": "lessons/PRI6_u4l6/worksheet.docx",
+"pptx": "lessons/PRI6_u4l6/deck/PRI6_U4L6_Have_You_Ever_Present_Perfect.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6_u4l6/deck/Teachers_Guide_PRI6_U4L6_Have_You_Ever_Present_Perfect.docx"
+]
+],
 "em": [
 "🎆",
 "🧗",
@@ -11432,11 +11747,18 @@ const DATA={
 "words": "spider, flower, butterfly, bee, tree, caterpillar, ant",
 "f": {
 "game": "lessons/KDG2A-0059_u5l7/game.html",
-"slides": "lessons/KDG2A-0059_u5l7/slides.html",
+"slides": "lessons/KDG2A-0059_u5l7/deck/index.html",
 "answers": "lessons/KDG2A-0059_u5l7/answers.html",
 "ws": "lessons/KDG2A-0059_u5l7/worksheet.pdf",
-"docx": "lessons/KDG2A-0059_u5l7/worksheet.docx"
+"docx": "lessons/KDG2A-0059_u5l7/worksheet.docx",
+"pptx": "lessons/KDG2A-0059_u5l7/deck/KDG2A_U5L7_We_Can_Share.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2A-0059_u5l7/deck/Teachers_Guide_KDG2A_U5L7_We_Can_Share.docx"
+]
+],
 "em": [
 "🕷️",
 "🌸",
@@ -11452,11 +11774,18 @@ const DATA={
 "words": "hear, ear, beard, spear, clear, appears, chair, hair, pair, fair, stairs, Claire",
 "f": {
 "game": "lessons/PRI3_u4l6/game.html",
-"slides": "lessons/PRI3_u4l6/slides.html",
+"slides": "lessons/PRI3_u4l6/deck/index.html",
 "answers": "lessons/PRI3_u4l6/answers.html",
 "ws": "lessons/PRI3_u4l6/worksheet.pdf",
-"docx": "lessons/PRI3_u4l6/worksheet.docx"
+"docx": "lessons/PRI3_u4l6/worksheet.docx",
+"pptx": "lessons/PRI3_u4l6/deck/PRI3_U4L6_Claire_at_the_Fair_ear_and_air.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI3_u4l6/deck/Teachers_Guide_PRI3_U4L6_Claire_at_the_Fair_ear_and_air.docx"
+]
+],
 "em": [
 "👂",
 "🧔",
@@ -11472,11 +11801,18 @@ const DATA={
 "words": "rubbish, recycled, material, bottle, earthquake, rainwater, community, strong",
 "f": {
 "game": "lessons/SECF_u6l4/game.html",
-"slides": "lessons/SECF_u6l4/slides.html",
+"slides": "lessons/SECF_u6l4/deck/index.html",
 "answers": "lessons/SECF_u6l4/answers.html",
 "ws": "lessons/SECF_u6l4/worksheet.pdf",
-"docx": "lessons/SECF_u6l4/worksheet.docx"
+"docx": "lessons/SECF_u6l4/worksheet.docx",
+"pptx": "lessons/SECF_u6l4/deck/SECF_U6L4_EcoARK_A_Recycled_Building.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF_u6l4/deck/Teachers_Guide_SECF_U6L4_EcoARK_A_Recycled_Building.docx"
+]
+],
 "em": [
 "🗑️",
 "♻️",
@@ -11492,11 +11828,18 @@ const DATA={
 "words": "daddy, mummy, sister, brother, grandpa, grandma",
 "f": {
 "game": "lessons/KDG1-0067_u4l2/game.html",
-"slides": "lessons/KDG1-0067_u4l2/slides.html",
+"slides": "lessons/KDG1-0067_u4l2/deck/index.html",
 "answers": "lessons/KDG1-0067_u4l2/answers.html",
 "ws": "lessons/KDG1-0067_u4l2/worksheet.pdf",
-"docx": "lessons/KDG1-0067_u4l2/worksheet.docx"
+"docx": "lessons/KDG1-0067_u4l2/worksheet.docx",
+"pptx": "lessons/KDG1-0067_u4l2/deck/KDG1_U4L2_Who_s_She_My_Family.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG1-0067_u4l2/deck/Teachers_Guide_KDG1_U4L2_Who_s_She_My_Family.docx"
+]
+],
 "em": [
 "👨",
 "👩",
@@ -11539,11 +11882,18 @@ const DATA={
 "words": "amazing, metal, place, road",
 "f": {
 "game": "lessons/SECF-0053_u6l3/game.html",
-"slides": "lessons/SECF-0053_u6l3/slides.html",
+"slides": "lessons/SECF-0053_u6l3/deck/index.html",
 "answers": "lessons/SECF-0053_u6l3/answers.html",
 "ws": "lessons/SECF-0053_u6l3/worksheet.pdf",
-"docx": "lessons/SECF-0053_u6l3/worksheet.docx"
+"docx": "lessons/SECF-0053_u6l3/worksheet.docx",
+"pptx": "lessons/SECF-0053_u6l3/deck/SECF_U6L3_Amazing_City_Places.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF-0053_u6l3/deck/Teachers_Guide_SECF_U6L3_Amazing_City_Places.docx"
+]
+],
 "em": [
 "🤩",
 "🔩",
@@ -11559,11 +11909,18 @@ const DATA={
 "words": "rabbit, mouse, spider, bee, ant, flower, tree",
 "f": {
 "game": "lessons/KDG2_u5l2/game.html",
-"slides": "lessons/KDG2_u5l2/slides.html",
+"slides": "lessons/KDG2_u5l2/deck/index.html",
 "answers": "lessons/KDG2_u5l2/answers.html",
 "ws": "lessons/KDG2_u5l2/worksheet.pdf",
-"docx": "lessons/KDG2_u5l2/worksheet.docx"
+"docx": "lessons/KDG2_u5l2/worksheet.docx",
+"pptx": "lessons/KDG2_u5l2/deck/KDG2_U5L2_How_Many_Spiders.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u5l2/deck/Teachers_Guide_KDG2_U5L2_How_Many_Spiders.docx"
+]
+],
 "em": [
 "🐰",
 "🐭",
@@ -11579,11 +11936,18 @@ const DATA={
 "words": "slide, stone, runway, broom, sweep, control",
 "f": {
 "game": "lessons/PRI6-0037_u4l5/game.html",
-"slides": "lessons/PRI6-0037_u4l5/slides.html",
+"slides": "lessons/PRI6-0037_u4l5/deck/index.html",
 "answers": "lessons/PRI6-0037_u4l5/answers.html",
 "ws": "lessons/PRI6-0037_u4l5/worksheet.pdf",
-"docx": "lessons/PRI6-0037_u4l5/worksheet.docx"
+"docx": "lessons/PRI6-0037_u4l5/worksheet.docx",
+"pptx": "lessons/PRI6-0037_u4l5/deck/PRI6_U4L5_Curling_A_Sport_on_Ice.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6-0037_u4l5/deck/Teachers_Guide_PRI6_U4L5_Curling_A_Sport_on_Ice.docx"
+]
+],
 "em": [
 "🥌",
 "🧊",
@@ -11599,11 +11963,18 @@ const DATA={
 "words": "doctor, chef, teacher, nurse, bus driver, student, singer, dancer, farmer, vet, firefighter, police officer",
 "f": {
 "game": "lessons/PRI2_u4l4/game.html",
-"slides": "lessons/PRI2_u4l4/slides.html",
+"slides": "lessons/PRI2_u4l4/deck/index.html",
 "answers": "lessons/PRI2_u4l4/answers.html",
 "ws": "lessons/PRI2_u4l4/worksheet.pdf",
-"docx": "lessons/PRI2_u4l4/worksheet.docx"
+"docx": "lessons/PRI2_u4l4/worksheet.docx",
+"pptx": "lessons/PRI2_u4l4/deck/PRI2_U4L4_Around_Town_Jobs.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI2_u4l4/deck/Teachers_Guide_PRI2_U4L4_Around_Town_Jobs.docx"
+]
+],
 "em": [
 "👨‍⚕️",
 "👨‍🍳",
@@ -11619,11 +11990,18 @@ const DATA={
 "words": "sweet, spicy, bitter, sour, salty, greasy, fruit salad, chicken wings, scrambled eggs",
 "f": {
 "game": "lessons/PRI5_u3l7/game.html",
-"slides": "lessons/PRI5_u3l7/slides.html",
+"slides": "lessons/PRI5_u3l7/deck/index.html",
 "answers": "lessons/PRI5_u3l7/answers.html",
 "ws": "lessons/PRI5_u3l7/worksheet.pdf",
-"docx": "lessons/PRI5_u3l7/worksheet.docx"
+"docx": "lessons/PRI5_u3l7/worksheet.docx",
+"pptx": "lessons/PRI5_u3l7/deck/PRI5_U3L7_Unit_3_Test_Day_Food_and_Taste.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI5_u3l7/deck/Teachers_Guide_PRI5_U3L7_Unit_3_Test_Day_Food_and_Taste.docx"
+]
+],
 "em": [
 "🍭",
 "🌶️",
@@ -11639,11 +12017,18 @@ const DATA={
 "words": "rabbit, mouse, spider, bee, ant, flower, tree, sky",
 "f": {
 "game": "lessons/KDG2_u5l1/game.html",
-"slides": "lessons/KDG2_u5l1/slides.html",
+"slides": "lessons/KDG2_u5l1/deck/index.html",
 "answers": "lessons/KDG2_u5l1/answers.html",
 "ws": "lessons/KDG2_u5l1/worksheet.pdf",
-"docx": "lessons/KDG2_u5l1/worksheet.docx"
+"docx": "lessons/KDG2_u5l1/worksheet.docx",
+"pptx": "lessons/KDG2_u5l1/deck/KDG2_U5L1_Let_s_Go_Outside.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2_u5l1/deck/Teachers_Guide_KDG2_U5L1_Let_s_Go_Outside.docx"
+]
+],
 "em": [
 "🐰",
 "🐭",
@@ -11659,11 +12044,18 @@ const DATA={
 "words": "rock climbing, mountain biking, surfing, paragliding, skydiving, water skiing, rafting, bungee jumping, watch fireworks, climb a mountain, explore a cave, swim in the ocean, ride a horse, go sledging",
 "f": {
 "game": "lessons/PRI6-0037_u4l4/game.html",
-"slides": "lessons/PRI6-0037_u4l4/slides.html",
+"slides": "lessons/PRI6-0037_u4l4/deck/index.html",
 "answers": "lessons/PRI6-0037_u4l4/answers.html",
 "ws": "lessons/PRI6-0037_u4l4/worksheet.pdf",
-"docx": "lessons/PRI6-0037_u4l4/worksheet.docx"
+"docx": "lessons/PRI6-0037_u4l4/worksheet.docx",
+"pptx": "lessons/PRI6-0037_u4l4/deck/PRI6_U4L4_Have_You_Ever_Outdoor_Fun.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI6-0037_u4l4/deck/Teachers_Guide_PRI6_U4L4_Have_You_Ever_Outdoor_Fun.docx"
+]
+],
 "em": [
 "🧗",
 "🚵",
@@ -11679,11 +12071,18 @@ const DATA={
 "words": "egg, caterpillar, pupa, butterfly",
 "f": {
 "game": "lessons/KDG2A-0059_u5l5/game.html",
-"slides": "lessons/KDG2A-0059_u5l5/slides.html",
+"slides": "lessons/KDG2A-0059_u5l5/deck/index.html",
 "answers": "lessons/KDG2A-0059_u5l5/answers.html",
 "ws": "lessons/KDG2A-0059_u5l5/worksheet.pdf",
-"docx": "lessons/KDG2A-0059_u5l5/worksheet.docx"
+"docx": "lessons/KDG2A-0059_u5l5/worksheet.docx",
+"pptx": "lessons/KDG2A-0059_u5l5/deck/KDG2A_U5L5_Butterfly_Life_Cycle.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/KDG2A-0059_u5l5/deck/Teachers_Guide_KDG2A_U5L5_Butterfly_Life_Cycle.docx"
+]
+],
 "em": [
 "🥚",
 "🐛",
@@ -11699,11 +12098,18 @@ const DATA={
 "words": "pilot, dentist, photographer, postal worker, architect, mechanic",
 "f": {
 "game": "lessons/PRI3-0024_u4l4/game.html",
-"slides": "lessons/PRI3-0024_u4l4/slides.html",
+"slides": "lessons/PRI3-0024_u4l4/deck/index.html",
 "answers": "lessons/PRI3-0024_u4l4/answers.html",
 "ws": "lessons/PRI3-0024_u4l4/worksheet.pdf",
-"docx": "lessons/PRI3-0024_u4l4/worksheet.docx"
+"docx": "lessons/PRI3-0024_u4l4/worksheet.docx",
+"pptx": "lessons/PRI3-0024_u4l4/deck/PRI3_U4L4_Jobs_Wrap_Up.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/PRI3-0024_u4l4/deck/Teachers_Guide_PRI3_U4L4_Jobs_Wrap_Up.docx"
+]
+],
 "em": [
 "👩‍✈️",
 "👨‍⚕️",
@@ -11719,11 +12125,18 @@ const DATA={
 "words": "castle, church, mosque, temple",
 "f": {
 "game": "lessons/SECF-0053_u6l2/game.html",
-"slides": "lessons/SECF-0053_u6l2/slides.html",
+"slides": "lessons/SECF-0053_u6l2/deck/index.html",
 "answers": "lessons/SECF-0053_u6l2/answers.html",
 "ws": "lessons/SECF-0053_u6l2/worksheet.pdf",
-"docx": "lessons/SECF-0053_u6l2/worksheet.docx"
+"docx": "lessons/SECF-0053_u6l2/worksheet.docx",
+"pptx": "lessons/SECF-0053_u6l2/deck/SECF_U6L2_City_Places_Past_Simple.pptx"
 },
+"x": [
+[
+"Teacher's guide",
+"lessons/SECF-0053_u6l2/deck/Teachers_Guide_SECF_U6L2_City_Places_Past_Simple.docx"
+]
+],
 "em": [
 "🏰",
 "⛪",

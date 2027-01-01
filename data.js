@@ -1,5 +1,5 @@
 const DATA={
-"updated": "1 Jan 2027, 18:10",
+"updated": "1 Jan 2027, 19:28",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -2299,8 +2299,8 @@ const DATA={
 "end": "12:00",
 "cls": "PRI1-0014",
 "lesson": "Unit 7 · Lesson 5 · Phonics · SB 31, PB 113-115",
-"title": "Phonics: b, f, y, z",
-"words": "ball, bird, fish, fast, yo-yo, yellow, zebra, zoo, superhero, dream",
+"title": "Phonics: x, y, z",
+"words": "fox, box, yes, yo-yo, yellow, zip, zebra, zoo, superhero, dream, fast",
 "mats": [
 "PRI1_u7l5"
 ],
@@ -2310,7 +2310,7 @@ const DATA={
 5,
 "Flashcards",
 [
-"Show a card and say the word: ball.",
+"Show a card and say the word: dream.",
 "Everybody repeats it like a mouse, a giant, a robot, then very slowly.",
 "Let a child choose the next voice."
 ],
@@ -2326,7 +2326,7 @@ const DATA={
 [
 "Hide a flashcard behind the paper.",
 "Move the paper down very slowly. \"What is it?\"",
-"The children guess: bird? fish? The first right team gets a point."
+"The children guess: fast? fox? The first right team gets a point."
 ],
 [
 "Do we sit and look? Yes.",
@@ -2353,7 +2353,7 @@ const DATA={
 "Flashcards and space",
 [
 "You are the wolf at the front. The children stand at the back.",
-"Show a card. The children say the word (fast, yo-yo, yellow, zebra, zoo, superhero) and take one step.",
+"Show a card. The children say the word (box, yes, yo-yo, yellow, zip, zebra) and take one step.",
 "After some cards shout \"Dinner time!\" Everybody goes back to the wall fast."
 ],
 [
@@ -11202,27 +11202,27 @@ const DATA={
 {
 "id": "PRI1_u7l5",
 "cls": "PRI1",
-"title": "Phonics: b, f, y, z 🦸",
+"title": "Phonics: x, y, z 🦊",
 "date": "2027-01-16",
-"words": "ball, bird, fish, fast, yo-yo, yellow, zebra, zoo, superhero, dream",
+"words": "fox, box, yes, yo-yo, yellow, zip, zebra, zoo, superhero, dream, fast",
 "f": {
 "game": "lessons/PRI1_u7l5/game.html",
 "slides": "lessons/PRI1_u7l5/deck/index.html",
 "answers": "lessons/PRI1_u7l5/answers.html",
 "ws": "lessons/PRI1_u7l5/worksheet.pdf",
 "docx": "lessons/PRI1_u7l5/worksheet.docx",
-"pptx": "lessons/PRI1_u7l5/deck/PRI1_U7L5_Phonics_b_f_y_z.pptx"
+"pptx": "lessons/PRI1_u7l5/deck/PRI1_U7L5_Phonics_x_y_z.pptx"
 },
 "x": [
 [
 "Teacher's guide",
-"lessons/PRI1_u7l5/deck/Teachers_Guide_PRI1_U7L5_Phonics_b_f_y_z.docx"
+"lessons/PRI1_u7l5/deck/Teachers_Guide_PRI1_U7L5_Phonics_x_y_z.docx"
 ]
 ],
 "em": [
-"⚽",
-"🐦",
-"🐟"
+"🦊",
+"📦",
+"✅"
 ],
 "th": "thumbs/PRI1_u7l5.jpg"
 },

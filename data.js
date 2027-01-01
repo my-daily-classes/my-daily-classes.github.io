@@ -1,5 +1,5 @@
 const DATA={
-"updated": "1 Jan 2027, 19:42",
+"updated": "1 Jan 2027, 20:06",
 "schedule": [
 {
 "date": "2026-12-27",
@@ -3253,7 +3253,7 @@ const DATA={
 "cls": "KDG1-0067",
 "lesson": "Unit 4 · Lesson 8 · Review & Test · SB 8",
 "title": "Unit 4 review",
-"words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, orange, pen",
+"words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, octopus, pencil",
 "mats": [
 "KDG1_u4l8"
 ],
@@ -3264,7 +3264,7 @@ const DATA={
 "Flashcards and one monster picture",
 [
 "Mix the monster picture into the cards. The children stand near you.",
-"Turn the cards one by one. Everybody says the word: grandma, grandpa, milk, nose, orange, pen.",
+"Turn the cards one by one. Everybody says the word: grandma, grandpa, milk, nose, octopus, pencil.",
 "When the monster comes, they walk fast to the safe wall. The monster (you) tries to tag them."
 ],
 [
@@ -10907,7 +10907,7 @@ const DATA={
 "cls": "KDG1",
 "title": "Unit 4 Review: My Family ⭐",
 "date": "2027-01-23",
-"words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, orange, pen",
+"words": "mummy, daddy, brother, sister, grandma, grandpa, milk, nose, octopus, pencil",
 "f": {
 "game": "lessons/KDG1_u4l8/game.html",
 "slides": "lessons/KDG1_u4l8/deck/index.html",

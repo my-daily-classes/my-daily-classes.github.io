@@ -1,6 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Private page</title>
 <style>html,body{height:100%;margin:0}body{display:grid;place-items:center;background:#f2f3f8;color:#2a2f4a;font:18px/1.5 system-ui,sans-serif;text-align:center}p{padding:24px;margin:0}</style></head><body><p id="s">This is a private page.</p>
 <script>
+onhashchange=()=>location.reload();
 (async()=>{const say=t=>document.getElementById('s').textContent=t,sw=navigator.serviceWorker;if(!sw)return;
 const db=()=>new Promise((ok,no)=>{const r=indexedDB.open('my-classes',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const m=/^#k=([\w-]{43})$/.exec(location.hash);if(location.hash)history.replaceState(null,'',location.pathname);
